@@ -81,6 +81,6 @@ Sensor-based automatic irrigation and temperature control with pump, fan and LCD
 - Robotics and Automation
 
 ## Connect with Me
-
+- sanberkkayaa@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/sanberk-kaya-216284341/)
 - Istanbul, Türkiye
